@@ -1,8 +1,8 @@
 {
-  "version": "3.5.1164",
-  "versionCode": 305116400,
-  "file": "https://github.com/huuson889/Keepit-Release/releases/download/v3.5.1164/Keepit-Extension-v3.5.1164.zip",
-  "sha256": "23ace3f79bc8c4510f478024885feb4e0a0037525929fec397f7544c2ca0b61e",
+  "version": "3.5.1165",
+  "versionCode": 305116500,
+  "file": "https://github.com/huuson889/Keepit-Release/releases/download/v3.5.1165/Keepit-Extension-v3.5.1165.zip",
+  "sha256": "966f3db383758ca2f7ab1165cd6b2163f6c6302c9aefbb875f0333ab26d77692",
   "keyId": "k1",
-  "sig": "dXrsHMCXL0D7BTR1ZmU4MLccPGbRuYSSiGBMHYkaIHFCw1jksNWM7Jwq0bLA+gtSM3YzHnQ1j3FiMwIX3hvvrQ=="
+  "sig": "tI8H17LDJD7vTKVM9J/6bHE4DgO2bjUoUpk6tEsZ7BnLD2ge4vw854TVD5aNVl6lNHYfojRGSpFKloCRvPyZ0w=="
 }
