@@ -1,8 +1,8 @@
 {
-  "version": "3.5.1203",
-  "versionCode": 305120300,
-  "file": "https://github.com/huuson889/Keepit-Release/releases/download/v3.5.1203/Keepit-v3.5.1203.apk",
-  "sha256": "3b64731d4877ffa7d8ca7502015beeb062931382a1885edaee2fe4bc7c0a17c0",
+  "version": "3.5.1204",
+  "versionCode": 305120400,
+  "file": "https://github.com/huuson889/Keepit-Release/releases/download/v3.5.1204/Keepit-v3.5.1204.apk",
+  "sha256": "6f3df292e9c3f227c30990d914c39250a238834a973656a477ceb6eefd928e11",
   "keyId": "k1",
-  "sig": "6JAAYlUezYDN9Ubufh06476+5mSA2ht8XNykxfi0OxAGOsW5WS+tU/GS220H/TmgXvNCxPLxx4c0y9CAUkapLw=="
+  "sig": "/yvGGMo4cOB0HM70A8CiuYfDEPrwnU2WNjOKL9IcuTwir3/hTP9j+PE5+9nra0GUCMj1H1P8hr9aNGd/kmZNeg=="
 }
